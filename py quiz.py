@@ -57,7 +57,7 @@ def ask_quiz(index):
 
 # 5. Main Window
 root = tk.Tk()
-root.title("Time + Gnanam App")
+root.title("Time + Gnanam App - Version 1")
 root.geometry("400x500")
 
 tk.Label(root, text="Time + Gnanam App", font=("Arial", 16, "bold")).pack(pady=10)
